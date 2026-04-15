@@ -1,0 +1,15 @@
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\bin\Debug\net10.0\LINQ_Internals.exe
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\bin\Debug\net10.0\LINQ_Internals.deps.json
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\bin\Debug\net10.0\LINQ_Internals.runtimeconfig.json
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\bin\Debug\net10.0\LINQ_Internals.dll
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\bin\Debug\net10.0\LINQ_Internals.pdb
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\LINQ_Internals.GeneratedMSBuildEditorConfig.editorconfig
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\LINQ_Internals.AssemblyInfoInputs.cache
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\LINQ_Internals.AssemblyInfo.cs
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\LINQ_Internals.csproj.CoreCompileInputs.cache
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\LINQ_Internals.sourcelink.json
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\LINQ_Internals.dll
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\refint\LINQ_Internals.dll
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\LINQ_Internals.pdb
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\LINQ_Internals.genruntimeconfig.cache
+D:\LeetCode\15-leetcode-patterns\LINQ_Internals\obj\Debug\net10.0\ref\LINQ_Internals.dll

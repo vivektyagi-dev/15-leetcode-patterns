@@ -1,0 +1,15 @@
+D:\LeetCode\15-leetcode-patterns\CodePractice\bin\Debug\net10.0\CodePractice.exe
+D:\LeetCode\15-leetcode-patterns\CodePractice\bin\Debug\net10.0\CodePractice.deps.json
+D:\LeetCode\15-leetcode-patterns\CodePractice\bin\Debug\net10.0\CodePractice.runtimeconfig.json
+D:\LeetCode\15-leetcode-patterns\CodePractice\bin\Debug\net10.0\CodePractice.dll
+D:\LeetCode\15-leetcode-patterns\CodePractice\bin\Debug\net10.0\CodePractice.pdb
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\CodePractice.GeneratedMSBuildEditorConfig.editorconfig
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\CodePractice.AssemblyInfoInputs.cache
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\CodePractice.AssemblyInfo.cs
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\CodePractice.csproj.CoreCompileInputs.cache
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\CodePractice.sourcelink.json
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\CodePractice.dll
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\refint\CodePractice.dll
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\CodePractice.pdb
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\CodePractice.genruntimeconfig.cache
+D:\LeetCode\15-leetcode-patterns\CodePractice\obj\Debug\net10.0\ref\CodePractice.dll

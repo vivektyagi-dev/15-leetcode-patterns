@@ -1,0 +1,15 @@
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\bin\Debug\net10.0\15-leetcode-patterns.exe
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\bin\Debug\net10.0\15-leetcode-patterns.deps.json
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\bin\Debug\net10.0\15-leetcode-patterns.runtimeconfig.json
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\bin\Debug\net10.0\15-leetcode-patterns.dll
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\bin\Debug\net10.0\15-leetcode-patterns.pdb
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\15-leetcode-patterns.GeneratedMSBuildEditorConfig.editorconfig
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\15-leetcode-patterns.AssemblyInfoInputs.cache
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\15-leetcode-patterns.AssemblyInfo.cs
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\15-leetcode-patterns.csproj.CoreCompileInputs.cache
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\15-leetcode-patterns.sourcelink.json
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\15-leetcode-patterns.dll
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\refint\15-leetcode-patterns.dll
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\15-leetcode-patterns.pdb
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\15-leetcode-patterns.genruntimeconfig.cache
+D:\LeetCode\15-leetcode-patterns\15-leetcode-patterns\obj\Debug\net10.0\ref\15-leetcode-patterns.dll
